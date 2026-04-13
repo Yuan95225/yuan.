@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: "Microsoft JhengHei";
+
+    background: radial-gradient(circle at top, #2a0000, #000000);
+
+    color: #e0e0e0;
+}
+nav {
+    background-color: #0b0b0b;   /* 深黑 */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid darkred; /* 血紅線 */
+}
+
+nav a {
+    color: #e0e0e0;
+    margin: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+    padding: 6px 10px;
+    background-color: #0b0b0b;
+    border-bottom: 3px solid rgb(255, 0, 0);
+}
+
+nav a:hover {
+    color: darkred;
+    background-color: #1a1a1a;
+    border-radius: 5px;
+    box-shadow: 0 0 10px darkred;
+}
+
+.container {
+    padding: 30px;
+    line-height: 1;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+.characters{
+    display: flex;
+    gap: 25px;
+    text-align: center;
+}
+.card{
+    text-align: center;
+}
+
+.img1{
+    display: block;
+    margin: auto;
+}
